@@ -1,0 +1,61 @@
+:root {
+  /* Backgrounds */
+  --bg-app: #0c1018;
+  --bg-panel: #121826;
+  --bg-card: #161d2e;
+  --bg-card-alt: #1a2236;
+  --bg-input: #0e1420;
+  --bg-input-focus: #14304a;
+
+  /* Borders */
+  --border-subtle: #232b3d;
+  --border-strong: #2e394f;
+  --border-accent: #d98a2b;
+
+  /* Text */
+  --text-primary: #e7ebf3;
+  --text-secondary: #92a0b8;
+  --text-muted: #5c6883;
+  --text-inverse: #0c1018;
+
+  /* Accents */
+  --accent-orange: #e39a3a;
+  --accent-orange-hover: #f0aa4e;
+  --accent-blue: #3b82c4;
+  --accent-blue-soft: #274a6b;
+
+  /* Semantic */
+  --positive: #3fbf7f;
+  --positive-bg: #123322;
+  --negative: #e5555f;
+  --negative-bg: #331417;
+  --neutral: #d9b25a;
+
+  /* Type */
+  --font-ui: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+  --fs-xxs: 0.68rem;
+  --fs-xs: 0.74rem;
+  --fs-sm: 0.82rem;
+  --fs-base: 0.92rem;
+  --fs-md: 1.05rem;
+  --fs-lg: 1.3rem;
+  --fs-xl: 1.7rem;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Shadow */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+}
