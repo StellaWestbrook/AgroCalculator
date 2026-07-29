@@ -208,7 +208,7 @@ const UI = (() => {
     const usdNode = document.getElementById(pair.usd);
     if (!uahNode || !usdNode) return;
     const usd = parseFloat(usdNode.value) || 0;
-    uahNode.value = (usd * rate).toFixed(2);
+    uahNode.value = Math.round(usd * rate);
   }
 
   /** Populate every USD field from its UAH counterpart. Call once on boot. */
